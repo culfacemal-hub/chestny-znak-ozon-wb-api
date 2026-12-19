@@ -1,0 +1,11 @@
+# chestny-znak-ozon-wb-api
+
+> Примеры на Python для API «Честного знака» (ГИС МТ, СУЗ, True API) и FBS Ozon/Wildberries с кодами маркировки. Из программы СальдоКлауд (https://saldocloud.ru).
+
+- [README](README.md): что внутри, быстрый старт, важные оговорки
+- [Частые вопросы](docs/faq.md): заказ кодов, 403 при входе, DataMatrix 20×20, FBS, вывод из оборота
+- [СУЗ](chestny_znak/suz.py): заказ кодов маркировки, получение блоками
+- [True API](chestny_znak/true_api.py): проверка кодов, вывод/возврат в оборот, корректировка
+- [Ozon FBS](marketplaces/ozon_fbs.py), [Wildberries FBS](marketplaces/wb_fbs.py)
+- [MCP](mcp/chestny_znak_mcp.py): инструменты маркировки для ИИ-помощников
+- [СальдоКлауд](https://saldocloud.ru/llms.txt): та же работа без кода — склад, продажи, ЧЗ, маркетплейсы
